@@ -1,0 +1,15 @@
+# Clock
+set_io clk P7
+
+# Reset button
+set_io rst_n P8
+
+# LEDs
+set_io io_led[0] J11
+set_io io_led[1] K11
+set_io io_led[2] K12
+set_io io_led[3] K14
+set_io io_led[4] L12
+set_io io_led[5] L14
+set_io io_led[6] M12
+set_io io_led[7] N14

@@ -1,0 +1,5 @@
+cd ~/fpga-projects/nn-accelerator
+source venv/bin/activate
+python train_export.py
+
+deactivate
